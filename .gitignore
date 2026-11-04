@@ -1,0 +1,17 @@
+
+# Keil 编译输出文件
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+*.axf
+*.hex
+*.obj
+*.lst
+*.map
+*.crf
+*.d
+*.o
+*.sct
+*.uvguix.*
+
+# 系统缓存
+Thumbs.db
