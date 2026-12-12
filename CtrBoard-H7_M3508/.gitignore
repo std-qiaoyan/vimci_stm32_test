@@ -1,0 +1,26 @@
+# Keil MDK 编译输出
+MDK-ARM/CtrBoard-H7_M3508/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/*.uvguix.*
+*.uvguix.*
+*.bak
+*.dep
+*.iex
+*.htm
+*.lnp
+*.map
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.lst
+
+# 其他
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
